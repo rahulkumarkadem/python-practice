@@ -1,1 +1,91 @@
+1. Student Information Display
+print("Name: Rahul Kumar")
+print("Age: 24")
+print("Qualification: M.Tech")
+print("College: JNTUH")
+print("City: Hyderabad")
 
+2. Student Marks Calculator
+name = input("Enter name: ")
+m1 = int(input("Subject 1: "))
+m2 = int(input("Subject 2: "))
+m3 = int(input("Subject 3: "))
+m4 = int(input("Subject 4: "))
+m5 = int(input("Subject 5: "))
+total = m1 + m2 + m3 + m4 + m5
+average = total / 5
+print("Name:", name)
+print("Total:", total)
+print("Average:", average)
+
+
+3. Personal Profile Generator
+  name = input("Enter name: ")
+age = input("Enter age: ")
+qualification = input("Enter qualification: ")
+college = input("Enter college: ")
+city = input("Enter city: ")
+
+print("\n--- PERSONAL PROFILE ---")
+print("Name: " + name)
+print("Age: " + age)
+print("Qualification: " + qualification)
+print("College: " + college)
+print("City: " + city)
+
+
+4. Shopping Bill Generator
+  p1 = input("Product 1: ")
+q1 = int(input("Quantity: "))
+a1 = float(input("Price: "))
+
+p2 = input("Product 2: ")
+q2 = int(input("Quantity: "))
+a2 = float(input("Price: "))
+
+p3 = input("Product 3: ")
+q3 = int(input("Quantity: "))
+a3 = float(input("Price: "))
+
+p4 = input("Product 4: ")
+q4 = int(input("Quantity: "))
+a4 = float(input("Price: "))
+
+p5 = input("Product 5: ")
+q5 = int(input("Quantity: "))
+a5 = float(input("Price: "))
+
+c1 = q1 * a1
+c2 = q2 * a2
+c3 = q3 * a3
+c4 = q4 * a4
+c5 = q5 * a5
+
+total = c1 + c2 + c3 + c4 + c5
+
+print("\n--- SHOPPING BILL ---")
+print(p1, "=", c1)
+print(p2, "=", c2)
+print(p3, "=", c3)
+print(p4, "=", c4)
+print(p5, "=", c5)
+print("Final Bill:", total)
+
+5. Employee Salary Calculator
+  emp_id = input("Employee ID: ")
+name = input("Employee Name: ")
+dept = input("Department: ")
+basic = float(input("Basic Salary: "))
+
+hra = basic * 20 / 100
+da = basic * 10 / 100
+gross = basic + hra + da
+
+print("\n--- SALARY DETAILS ---")
+print("Employee ID:", emp_id)
+print("Name:", name)
+print("Department:", dept)
+print("Basic Salary:", basic)
+print("HRA:", hra)
+print("DA:", da)
+print("Gross Salary:", gross)
