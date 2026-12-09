@@ -1,1 +1,114 @@
+1. String Information Display
+# String Information Display
+
+name = input("Enter your full name: ")
+city = input("Enter your city: ")
+college = input("Enter your college name: ")
+
+print("\n--- Personal Information ---")
+
+print("Full Name:", name)
+print("City:", city)
+print("College:", college)
+
+print("\n--- String Length ---")
+
+print("Name Length:", len(name))
+print("City Length:", len(city))
+print("College Length:", len(college))
+
+
+2. String Indexing and Slicing
+# String Indexing and Slicing
+
+word = input("Enter a word: ")
+
+print("\n--- String Operations ---")
+
+print("Original Word:", word)
+print("First Character:", word[0])
+print("Last Character:", word[-1])
+print("First Three Characters:", word[:3])
+print("Last Three Characters:", word[-3:])
+print("Reverse String:", word[::-1])
+
+
+3. String Operations
+# String Operations
+
+str1 = input("Enter first string: ")
+str2 = input("Enter second string: ")
+
+combined = str1 + str2
+with_space = str1 + " " + str2
+
+print("\n--- String Operations ---")
+
+print("Joined Strings:", combined)
+print("Strings With Space:", with_space)
+print("First String Repeated Five Times:", str1 * 5)
+
+print("Uppercase:", with_space.upper())
+print("Lowercase:", with_space.lower())
+
+4. Name Formatting Application
+# Name Formatting Application
+
+name = input("Enter your full name: ")
+
+clean_name = name.strip()
+
+words = clean_name.split()
+
+print("\n--- Name Formatting ---")
+
+print("Original Name:", name)
+print("Clean Name:", clean_name)
+print("Uppercase:", clean_name.upper())
+print("Lowercase:", clean_name.lower())
+print("Title Case:", clean_name.title())
+
+print("Number of Characters:", len(clean_name))
+
+if len(words) >= 2:
+    print("First Name:", words[0])
+    print("Last Name:", words[-1])
+else:
+    print("Enter at least two names to display first and last names.")
+
+6. String Replacement and Search Application
+# String Replacement and Search Application
+
+paragraph = input("Enter a paragraph: ")
+
+search_word = input("Enter word to search: ")
+
+replace_word = input("Enter replacement word: ")
+
+start_word = input("Enter starting word to check: ")
+
+end_word = input("Enter ending word to check: ")
+
+print("\n--- Search Results ---")
+
+print("Word Position:", paragraph.find(search_word))
+
+print("Word Count:", paragraph.count(search_word))
+
+if search_word in paragraph:
+    print("Search Word Found.")
+else:
+    print("Search Word Not Found.")
+
+new_paragraph = paragraph.replace(search_word, replace_word)
+
+print("Updated Paragraph:", new_paragraph)
+
+print("\n--- Start and End Checking ---")
+
+print("Starts With:", paragraph.startswith(start_word))
+
+print("Ends With:", paragraph.endswith(end_word))
+
+
 
