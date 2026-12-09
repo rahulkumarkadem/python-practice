@@ -1,1 +1,125 @@
+1. Mathematical Operations Calculator
+# Mathematical Operations Calculator
 
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+print("\n--- Mathematical Operations ---")
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+
+if b != 0:
+    print("Division:", a / b)
+    print("Floor Division:", a // b)
+    print("Modulus:", a % b)
+else:
+    print("Division: Not possible (division by zero)")
+    print("Floor Division: Not possible")
+    print("Modulus: Not possible")
+
+print("Exponentiation:", a ** b)
+
+
+2. Number Comparison Program
+# Number Comparison Program
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+print("\n--- Comparison Results ---")
+
+print("a == b:", a == b)
+print("a != b:", a != b)
+print("a > b:", a > b)
+print("a < b:", a < b)
+print("a >= b:", a >= b)
+print("a <= b:", a <= b)
+
+if a > b:
+    print("First number is greater than second number.")
+elif a < b:
+    print("First number is less than second number.")
+else:
+    print("Both numbers are equal.")
+
+3. Assignment Operators Demonstration
+# Assignment Operators Demonstration
+
+a = 50
+print("Initial value:", a)
+
+a += 10
+print("After += 10:", a)
+
+a -= 5
+print("After -= 5:", a)
+
+a *= 2
+print("After *= 2:", a)
+
+a /= 5
+print("After /= 5:", a)
+
+a //= 3
+print("After //= 3:", a)
+
+a %= 4
+print("After %= 4:", a)
+
+a **= 2
+print("After **= 2:", a)
+
+4. Student Eligibility Checker
+# Student Eligibility Checker
+
+age = int(input("Enter student age: "))
+percentage = float(input("Enter student percentage: "))
+income = float(input("Enter family annual income: "))
+
+eligible = (
+    age >= 18 and
+    age <= 25 and
+    percentage >= 85 and
+    income < 300000
+)
+
+print("\n--- Scholarship Eligibility ---")
+
+if eligible:
+    print("Student is eligible for scholarship.")
+else:
+    print("Student is not eligible for scholarship.")
+
+5. Membership Operators – Search Program
+
+# Membership Operators - Search Program
+
+languages = []
+
+print("Enter five programming languages:")
+
+for i in range(5):
+    language = input("Enter language: ")
+    languages.append(language)
+
+search = input("\nEnter language to search: ")
+
+print("\n--- List Search Results ---")
+
+if search in languages:
+    print(search, "is available in the list.")
+else:
+    print(search, "is not available in the list.")
+
+print("\n--- Membership Operators ---")
+print("Python in languages:", "Python" in languages)
+print("Java not in languages:", "Java" not in languages)
+
+# Membership operators with strings
+text = "Python Programming"
+
+print("\n--- String Membership ---")
+print("'Python' in text:", "Python" in text)
+print("'Java' in text:", "Java" in text)
+print("'Java' not in text:", "Java" not in text)
