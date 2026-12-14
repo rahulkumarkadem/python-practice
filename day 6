@@ -1,1 +1,163 @@
+# 1. Student Information Management
+student = {
+    "id": 101,
+    "name": "Rahul",
+    "age": 23,
+    "course": "M.Tech",
+    "college": "JNTUH"
+}
 
+print(student)
+
+for key, value in student.items():
+    print(key, ":", value)
+
+print("Keys:", student.keys())
+print("Values:", student.values())
+print("Number of elements:", len(student))
+
+# 2. Dictionary Operations
+languages = {
+    "Python": "Guido van Rossum",
+    "C": "Dennis Ritchie",
+    "Java": "James Gosling",
+    "JavaScript": "Brendan Eich",
+    "Ruby": "Yukihiro Matsumoto"
+}
+
+print(languages)
+print("Python creator:", languages["Python"])
+
+languages["Go"] = "Robert Griesemer, Rob Pike and Ken Thompson"
+languages["Java"] = "James Gosling"
+languages.pop("Ruby")
+
+print("Java available:", "Java" in languages)
+print("Final:", languages)
+
+# 3. Dictionary Functions and Methods
+products = {
+    "Pen": 10,
+    "Book": 80,
+    "Bag": 500,
+    "Bottle": 150,
+    "Pencil": 5
+}
+
+print("Names:", products.keys())
+print("Prices:", products.values())
+print("Items:", products.items())
+print("Count:", len(products))
+
+copied = products.copy()
+copied.clear()
+
+print("Original:", products)
+print("Cleared copy:", copied)
+
+# 4. Employee Salary Management System
+salaries = {
+    101: 25000,
+    102: 30000,
+    103: 28000,
+    104: 35000,
+    105: 40000
+}
+
+eid = int(input("Employee ID to search: "))
+print("Salary:", salaries.get(eid, "Employee not found"))
+
+eid = int(input("Employee ID to update: "))
+
+if eid in salaries:
+    salaries[eid] = float(input("New salary: "))
+
+eid = int(input("Employee ID to remove: "))
+salaries.pop(eid, None)
+
+for eid, salary in salaries.items():
+    print(eid, salary)
+
+if salaries:
+    print("Total:", sum(salaries.values()))
+    print("Highest:", max(salaries.values()))
+    print("Lowest:", min(salaries.values()))
+
+# 5. Word Frequency Counter
+words = input("Enter paragraph: ").lower().split()
+frequency = {}
+
+for word in words:
+    frequency[word] = frequency.get(word, 0) + 1
+
+print("Frequencies:", frequency)
+
+if frequency:
+    highest = max(frequency, key=frequency.get)
+
+    print("Most frequent:", highest, frequency[highest])
+    print("Appearing once:", [w for w, n in frequency.items() if n == 1])
+
+# 6. Product Inventory Management
+inventory = {
+    "Pen": 10,
+    "Book": 4,
+    "Pencil": 20
+}
+
+name = input("New product name: ")
+inventory[name] = int(input("Quantity: "))
+
+name = input("Product to update: ")
+
+if name in inventory:
+    inventory[name] = int(input("New quantity: "))
+
+name = input("Product to search: ")
+print("Quantity:", inventory.get(name, "Not found"))
+
+name = input("Product to remove: ")
+inventory.pop(name, None)
+
+for product, quantity in inventory.items():
+    print(product, quantity, "LOW STOCK" if quantity < 5 else "")
+
+print("Total quantity:", sum(inventory.values()))
+
+# 7. Student Performance Analysis System
+students = {
+    "S101": {"name": "Asha", "Maths": 85, "Science": 90, "Python": 95},
+    "S102": {"name": "Bala", "Maths": 70, "Science": 65, "Python": 80},
+    "S103": {"name": "Charan", "Maths": 45, "Science": 55, "Python": 60},
+    "S104": {"name": "Divya", "Maths": 92, "Science": 88, "Python": 91},
+    "S105": {"name": "Eshan", "Maths": 30, "Science": 40, "Python": 50}
+}
+
+results = {}
+
+for sid, data in students.items():
+    marks = [data["Maths"], data["Science"], data["Python"]]
+    total = sum(marks)
+    results[sid] = total
+
+    print(sid, data, "Total:", total, "Average:", total / 3)
+
+topper = max(results, key=results.get)
+lowest = min(results, key=results.get)
+
+print("Topper:", students[topper]["name"])
+print("Lowest:", students[lowest]["name"])
+
+print("Above 80%:", [
+    students[s]["name"]
+    for s, t in results.items()
+    if t / 3 > 80
+])
+
+print("Passed all:", [
+    students[s]["name"]
+    for s, d in students.items()
+    if min(d["Maths"], d["Science"], d["Python"]) >= 35
+])
+
+print("Sorted:", sorted(results.items(), key=lambda x: x[1], reverse=True))
