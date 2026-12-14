@@ -1,1 +1,83 @@
+# 1. Student Marks List
+marks = [float(input(f"Subject {i} marks: ")) for i in range(1, 6)]
+
+print("Marks:", marks)
+print("First:", marks[0])
+print("Last:", marks[-1])
+print("Total:", sum(marks))
+print("Average:", sum(marks) / len(marks))
+print("Highest:", max(marks))
+print("Lowest:", min(marks))
+
+# 2. List Indexing and Slicing
+numbers = [int(input(f"Number {i}: ")) for i in range(1, 11)]
+
+print("First five:", numbers[:5])
+print("Last five:", numbers[-5:])
+print("Index 2 to 6:", numbers[2:7])
+print("Reverse:", numbers[::-1])
+print("Even indexes:", numbers[::2])
+print("Odd indexes:", numbers[1::2])
+
+# 3. List Operations
+list1 = [input(f"Group 1 language {i}: ") for i in range(1, 6)]
+list2 = [input(f"Group 2 language {i}: ") for i in range(1, 6)]
+
+print("Combined:", list1 + list2)
+print("Repeated first:", list1 * 3)
+print("Python available:", "Python" in list1 or "Python" in list2)
+
+list1[0] = input("New value for first item in list 1: ")
+
+print("Updated lists:", list1, list2)
+print("Total elements:", len(list1) + len(list2))
+
+# 4. Shopping Cart Management
+cart = ["Rice", "Milk", "Bread", "Eggs", "Oil"]
+
+cart.append(input("Add product: "))
+cart.extend([input("Add another product: ")])
+
+remove_item = input("Product to remove: ")
+if remove_item in cart:
+    cart.remove(remove_item)
+
+old = input("Product to update: ")
+if old in cart:
+    cart[cart.index(old)] = input("Replacement product: ")
+
+cart.insert(1, input("Product to insert at position 2: "))
+
+print("Final cart:", cart)
+print("Count:", len(cart))
+
+# 5. Number Sorting and Filtering System
+nums = [int(input(f"Number {i}: ")) for i in range(1, 11)]
+
+print("Original:", nums)
+print("Ascending:", sorted(nums))
+print("Descending:", sorted(nums, reverse=True))
+print("Even:", [n for n in nums if n % 2 == 0])
+print("Odd:", [n for n in nums if n % 2 != 0])
+
+unique = sorted(set(nums))
+print("Second largest:", unique[-2] if len(unique) >= 2 else "Not available")
+print("Second smallest:", unique[1] if len(unique) >= 2 else "Not available")
+
+# 6. Duplicate Removal Application
+nums = list(map(int, input("Enter numbers separated by spaces: ").split()))
+
+unique = []
+duplicates = []
+
+for n in nums:
+    if n not in unique:
+        unique.append(n)
+    elif n not in duplicates:
+        duplicates.append(n)
+
+print("Original:", nums)
+print("Duplicates:", duplicates)
+print("Without duplicates:", unique)
+print("Unique count:", len(unique))
 
