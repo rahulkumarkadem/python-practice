@@ -1,1 +1,197 @@
+# 1. Student Information Using Tuples
+student = (
+    input("Student ID: "),
+    input("Name: "),
+    int(input("Age: ")),
+    input("Course: "),
+    input("College: ")
+)
 
+print("Student tuple:", student)
+
+for item in student:
+    print(item)
+
+print("Total elements:", len(student))
+
+
+# 2. Tuple Indexing and Slicing
+values = tuple(int(input(f"Number {i}: ")) for i in range(1, 11))
+
+print("First:", values[0])
+print("Last:", values[-1])
+print("First five:", values[:5])
+print("Last five:", values[-5:])
+print("Index 2 to 7:", values[2:8])
+print("Reverse:", values[::-1])
+print("Even indexes:", values[::2])
+
+
+# 3. Tuple Operations
+t1 = tuple(input(f"Language {i}: ") for i in range(1, 6))
+t2 = tuple(input(f"Other language {i}: ") for i in range(1, 6))
+
+combined = t1 + t2
+
+print("Combined:", combined)
+print("Repeated:", t1 * 3)
+print("Python exists:", "Python" in combined)
+
+target = input("Language to locate/count: ")
+
+print("Count:", combined.count(target))
+
+if target in combined:
+    print("Position:", combined.index(target))
+
+print("Length:", len(combined))
+
+
+# 4. Tuple Packing and Unpacking
+employee = (
+    input("Employee ID: "),
+    input("Name: "),
+    input("Department: "),
+    input("Designation: "),
+    float(input("Salary: "))
+)
+
+eid, name, dept, designation, salary = employee
+
+print("ID:", eid)
+print("Name:", name)
+print("Department:", dept)
+print("Designation:", designation)
+print("Salary:", salary)
+
+updated = (eid, name, dept, designation, float(input("Updated salary: ")))
+
+print("Updated employee:", updated)
+
+
+# 5. Tuple Sorting and Searching System
+values = tuple(map(int, input("Enter 10 integers separated by spaces: ").split()))
+
+if values:
+    print("Tuple:", values)
+    print("Highest:", max(values))
+    print("Lowest:", min(values))
+    print("Sum:", sum(values))
+    print("Average:", sum(values) / len(values))
+    print("Ascending:", tuple(sorted(values)))
+    print("Descending:", tuple(sorted(values, reverse=True)))
+
+    target = int(input("Search number: "))
+    print("Found:", target in values)
+
+    unique = sorted(set(values))
+    print("Second largest:", unique[-2] if len(unique) >= 2 else "Not available")
+
+
+# 6. Duplicate Element Counter
+items = ("Python", "Java", "Python", "C", "Java", "Python", "C++")
+
+unique = set(items)
+counts = {item: items.count(item) for item in unique}
+
+print("Tuple:", items)
+print("Unique:", unique)
+print("Counts:", counts)
+print("Duplicates:", [x for x, n in counts.items() if n > 1])
+print("Most frequent:", max(counts, key=counts.get))
+print("Unique count:", len(unique))
+
+
+# 7. Student Result Management System
+names = ("Asha", "Bala", "Charan", "Divya", "Eshan")
+
+marks = tuple(float(input(f"Marks for {name}: ")) for name in names)
+
+for name, mark in zip(names, marks):
+    print(name, mark, "Pass" if mark >= 35 else "Fail")
+
+avg = sum(marks) / len(marks)
+
+print("Class average:", avg)
+print("Highest:", max(marks))
+print("Lowest:", min(marks))
+print("Above average:", [n for n, m in zip(names, marks) if m > avg])
+print("Descending marks:", sorted(marks, reverse=True))
+print("Top three:", sorted(marks, reverse=True)[:3])
+
+
+# 8. Railway Ticket Reservation System
+train = (
+    int(input("Train number: ")),
+    input("Train name: "),
+    input("Source: "),
+    input("Destination: "),
+    input("Departure time: "),
+    float(input("Ticket price: "))
+)
+
+print("Train details:", train)
+
+search_no = int(input("Train number to search: "))
+
+print("Train found" if search_no == train[0] else "Train not found")
+
+passengers = int(input("Number of passengers: "))
+print("Total ticket cost:", train[5] * passengers)
+
+new_price = float(input("Updated ticket price: "))
+updated_train = train[:5] + (new_price,)
+
+print("Updated train:", updated_train)
+
+
+# 9. Nested Tuple Data Analysis
+students = []
+
+for i in range(5):
+    sid = input("Student ID: ")
+    name = input("Student name: ")
+
+    marks = tuple(
+        float(input(f"{subject} marks: "))
+        for subject in ("Maths", "Science", "Python")
+    )
+
+    students.append((sid, name, *marks))
+
+totals = [(s, sum(s[2:])) for s in students]
+
+for s, total in totals:
+    print(s, "Total:", total, "Average:", total / 3)
+
+topper = max(totals, key=lambda x: x[1])
+lowest = min(totals, key=lambda x: x[1])
+
+print("Topper:", topper)
+print("Lowest:", lowest)
+print("Above 80%:", [s[1] for s, total in totals if total / 3 > 80])
+
+
+# 10. Product Sales Analysis System
+products = []
+
+for i in range(3):
+    pid = input("Product ID: ")
+    name = input("Product name: ")
+    price = float(input("Unit price: "))
+    quantity = int(input("Quantity sold: "))
+
+    products.append((pid, name, price, quantity))
+
+sales = [(p, p[2] * p[3]) for p in products]
+
+for p, amount in sales:
+    print(p, "Sales:", amount)
+
+total_sales = sum(amount for _, amount in sales)
+
+print("Overall sales:", total_sales)
+print("Highest sales:", max(sales, key=lambda x: x[1]))
+print("Lowest sales:", min(sales, key=lambda x: x[1]))
+print("Above ₹10000:", [p[1] for p, amount in sales if amount > 10000])
+print("Top three:", sorted(sales, key=lambda x: x[1], reverse=True)[:3])
