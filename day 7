@@ -1,0 +1,108 @@
+
+# 1. SET CREATION AND BASIC OPERATIONS
+
+numbers = {10, 20, 30, 40, 50, 10, 20, 60, 70, 80}
+print("Original Set:", numbers)
+print("Unique Elements:", len(numbers))
+
+numbers.add(90)
+print("After Adding:", numbers)
+
+numbers.remove(30)
+print("After Removing:", numbers)
+
+print("50 Exists:", 50 in numbers)
+print("100 Not Exists:", 100 not in numbers)
+print("Final Set:", numbers)
+
+
+# 2. SET UNION AND INTERSECTION
+
+group1 = {"Python", "Java", "C", "HTML"}
+group2 = {"Python", "C++", "JavaScript", "Java"}
+
+print("Group 1:", group1)
+print("Group 2:", group2)
+print("All Languages:", group1 | group2)
+print("Common Languages:", group1 & group2)
+print("Only Group 1:", group1 - group2)
+print("Only Group 2:", group2 - group1)
+
+print("Union:", group1.union(group2))
+print("Intersection:", group1.intersection(group2))
+print("Difference:", group1.difference(group2))
+
+
+# 3. SET FUNCTIONS AND METHODS
+
+numbers = {10, 20, 30, 40, 50, 60, 70, 80, 90, 100}
+
+print("Maximum:", max(numbers))
+print("Minimum:", min(numbers))
+print("Sum:", sum(numbers))
+print("Length:", len(numbers))
+
+numbers.pop()
+print("After Pop:", numbers)
+
+numbers.clear()
+print("After Clear:", numbers)
+
+fixed = frozenset({10, 20, 30, 40, 50, 60, 70, 80, 90, 100})
+print("Immutable Set:", fixed)
+
+
+# 4. DUPLICATE REMOVAL APPLICATION
+
+numbers = list(map(int, input("Enter numbers: ").split()))
+
+print("Original List:", numbers)
+
+unique = set(numbers)
+print("Unique Elements:", unique)
+
+removed = len(numbers) - len(unique)
+print("Duplicates Removed:", removed)
+
+result = list(unique)
+print("Unique List:", result)
+print("Ascending Order:", sorted(result))
+
+
+# 5. COLLEGE EVENT PARTICIPATION ANALYSIS
+
+coding = {101, 102, 103, 104, 105}
+sports = {103, 104, 106, 107}
+cultural = {104, 105, 108, 109}
+
+print("All Three Events:", coding & sports & cultural)
+
+all_students = coding | sports | cultural
+print("At Least One Event:", all_students)
+
+print("Only Coding:", coding - sports - cultural)
+print("Coding and Sports:", (coding & sports) - cultural)
+
+one_event = ((coding - sports - cultural)
+             | (sports - coding - cultural)
+             | (cultural - coding - sports))
+print("Exactly One Event:", one_event)
+
+college = set(range(101, 111))
+print("No Participation:", college - all_students)
+
+
+# 6. SET RELATIONSHIP CHECKER
+
+A = {10, 20, 30}
+B = {10, 20, 30, 40, 50}
+
+print("Set A:", A)
+print("Set B:", B)
+
+print("A Subset of B:", A.issubset(B))
+print("B Subset of A:", B.issubset(A))
+print("A Superset of B:", A.issuperset(B))
+print("Both Disjoint:", A.isdisjoint(B))
+print("Both Equal:", A == B)
+print("Common Elements:", A & B)
