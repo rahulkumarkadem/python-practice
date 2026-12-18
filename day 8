@@ -1,0 +1,164 @@
+1. Personal Information Input System
+Question: Write a Python program to accept the following details from the user:
+• Full name
+• Age
+• Gender
+• City
+• College name
+• Course name
+Display all the collected information in a structured format.
+Concepts to Use:
+• input() function
+• String data type
+• Variables
+• Multiple user inputs
+• print() function
+• Basic output formatting
+
+-------CODE------
+name = input()
+age = int(input())
+gender = input()
+city = input()
+college = input()
+course = input()
+
+print("STUDENT NAME:", name)
+print("AGE:", age)
+print("GENDER:", gender)
+print("CITY:", city)
+print("COLLEGE NAME:", college)
+print("COURSE NAME:", course)
+
+
+
+2. Multiple Integer Input Calculator
+Question: Write a Python program to accept two integer values from the user and perform the following 
+operations:
+• Addition
+• Subtraction
+• Multiplication
+• Division
+• Floor division
+• Modulus
+• Exponentiation
+Display all the results.
+Concepts to Use:
+• input() function
+• int() type conversion
+• Integer data type
+• Multiple variable assignments
+• Arithmetic operators
+• print() function
+
+-------CODE--------
+
+a = int(input())
+b = int(input())
+
+add = a + b
+sub = a - b
+multi = a * b
+div = a / b
+floordiv = a // b
+mod = a % b
+exp = a ** b
+
+print("Addition:", add)
+print("Subtraction:", sub)
+print("Multiplication:", multi)
+print("Division:", div)
+print("Floor division:", floordiv)
+print("Modulus:", mod)
+print("Exponentiation:", exp)
+
+
+
+
+3. List Input and Display
+Question: Write a Python program to accept five numbers from the user in a single line and store them 
+in a list.
+Perform the following operations:
+• Display the original list.
+• Display the first and last elements.
+• Calculate the sum of all elements.
+• Find the maximum and minimum values.
+• Display the average of all numbers.
+Concepts to Use:
+• input() function
+• split() method
+• map() function
+• int() type conversion
+• list() function
+• List creation
+• sum(), max() and min() functions
+• len() function
+MEDIUM LEVEL – 3 QUESTIONS
+4. Student Marks Input System
+Question: Develop a student marks input application.
+Accept the following details from the user:
+• Student name as a string.
+• Student ID as an integer.
+• Five subject marks as integers.
+• Attendance percentage as a float.
+Perform the following operations:
+• Store the five subject marks in a list.
+• Calculate the total marks.
+• Calculate the average marks.
+• Display the highest and lowest marks.
+• Display all student information.
+Concepts to Use:
+• input() function
+• int() type conversion
+• float() type conversion
+• String data type
+• List creation
+• split() method
+• map() function
+• sum(), max() and min() functions
+• len() function
+5. Tuple Input and Data Processing
+Question: Write a Python program to accept ten integer values from the user in a single line and store 
+them in a tuple.
+Perform the following operations:
+• Display the original tuple.
+• Display the first and last elements.
+• Calculate the sum and average.
+• Find the maximum and minimum values.
+• Display all even numbers.
+• Display all odd numbers.
+• Search for a particular number.
+Concepts to Use:
+• input() function
+• split() method
+• map() function
+• int() type conversion
+• tuple() function
+• Tuple creation
+• Tuple indexing
+• sum(), max() and min() functions
+• len() function
+• Membership operators
+• List comprehension
+6. Dictionary Input and Display System
+Question: Write a Python program to accept dictionary data from the user containing five students' 
+names and their respective marks.
+Perform the following operations:
+• Display the complete dictionary.
+• Display all student names.
+• Display all student marks.
+• Calculate the average marks.
+• Find the highest and lowest marks.
+• Search for a particular student.
+• Display students who scored above 80 marks.
+Concepts to Use:
+• input() function
+• ast.literal_eval() for safely parsing dictionary input
+• Dictionary creation
+• Key-value pairs
+• keys() method
+• values() method
+• items() method
+• sum(), max() and min() functions
+• Dictionary iteration
+• Conditional statements
