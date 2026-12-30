@@ -1,0 +1,248 @@
+1. Number Printing Application
+Question: Write a Python program to accept a positive integer from the user and display all numbers 
+from 1 up to the entered number.
+For example, if the user enters 10, display numbers from 1 to 10.
+Perform the same task using both a for loop and a while loop.
+Concepts to Use:
+• input() function
+• int() type conversion
+• for loop
+• while loop
+• range() function
+• Incrementing variables
+• print() function
+
+--------------------------------------------------------------------------------
+
+
+n = int(input("Enter number: "))
+
+for i in range(1, n+1):
+    print(i, end=" ")
+
+print()
+
+i = 1
+while i <= n:
+    print(i, end=" ")
+    i += 1
+
+--------------------------------------------------------------------------------
+
+2. Multiplication Table Generator
+Question: Develop a multiplication table generator.
+Accept a number from the user and display its multiplication table from 1 to 20.
+Display the output in the following format:
+• 5 × 1 = 5
+• 5 × 2 = 10
+• Continue up to 5 × 20 = 100.
+Allow the user to choose whether the table should be generated using a for loop or a while loop.
+Concepts to Use:
+• input() function
+• int() type conversion
+• for loop
+• while loop
+• range() function
+• Arithmetic operators
+• F-string formatting
+• Conditional statements
+--------------------------------------------------------------------------------
+n = int(input("Enter number: "))
+choice = int(input("1.For 2.While: "))
+
+if choice == 1:
+    for i in range(1, 21):
+        print(f"{n} x {i} = {n*i}")
+elif choice == 2:
+    i = 1
+    while i <= 20:
+        print(f"{n} x {i} = {n*i}")
+        i += 1
+else:
+    print("Invalid choice")
+--------------------------------------------------------------------------------  
+3. Sum and Average of Numbers
+Question: Write a Python program to accept a positive integer N from the user.
+Calculate and display:
+• Sum of numbers from 1 to N.
+• Average of numbers from 1 to N.
+• Count of numbers.
+• Sum of even numbers.
+• Sum of odd numbers.
+Perform the calculations using a for loop and a while loop.
+Concepts to Use:
+• input() function
+• int() type conversion
+• for loop
+• while loop
+• range() function
+• Accumulator variables
+• Modulus operator (%)
+• Arithmetic operators
+
+--------------------------------------------------------------------------------
+n = int(input("Enter N: "))
+total = even = odd = count = 0
+
+for i in range(1, n+1):
+    total += i
+    count += 1
+    if i % 2 == 0:
+        even += i
+    else:
+        odd += i
+
+print("Sum:", total)
+print("Average:", total/count)
+print("Count:", count)
+print("Even sum:", even)
+print("Odd sum:", odd)
+
+# Repeat using while
+i = 1
+total = even = odd = count = 0
+while i <= n:
+    total += i
+    count += 1
+    if i % 2 == 0:
+        even += i
+    else:
+        odd += i
+    i += 1
+
+print(total, total/count, count, even, odd)
+--------------------------------------------------------------------------------
+  
+  
+  MEDIUM LEVEL – 3 QUESTIONS
+4. Student Marks Analysis System
+Question: Develop a student marks analysis application.
+Accept the number of students and collect the marks of each student.
+Calculate and display:
+• Total marks obtained by all students.
+• Average marks.
+• Highest marks.
+• Lowest marks.
+• Number of students who passed.
+• Number of students who failed.
+Assume that students scoring 40 or above have passed.
+Display a separate result for every student.
+Concepts to Use:
+• input() function
+• Lists
+• for loop
+• range() function
+• Conditional statements
+• if-else statement
+• sum(), max() and min() functions
+• Accumulator and counter variables
+• Arithmetic operators
+--------------------------------------------------------------------------------
+n = int(input("Students: "))
+marks = []
+passed = failed = total = 0
+
+for i in range(n):
+    m = float(input("Enter marks: "))
+    marks.append(m)
+    total += m
+
+    if m >= 40:
+        print("Pass")
+        passed += 1
+    else:
+        print("Fail")
+        failed += 1
+
+print("Total:", total)
+print("Average:", total/n)
+print("Highest:", max(marks))
+print("Lowest:", min(marks))
+print("Passed:", passed)
+print("Failed:", failed)
+--------------------------------------------------------------------------------
+  
+5. ATM PIN Verification System Using While Loop
+Question: Develop an ATM PIN verification application.
+Set the correct PIN as 1234.
+Ask the user to enter their PIN.
+Apply the following conditions:
+1. Allow a maximum of three attempts.
+2. If the PIN is correct, display a successful login message.
+3. If the PIN is incorrect, display the number of attempts remaining.
+4. If all three attempts are incorrect, display an account access blocked message.
+5. Once the correct PIN is entered, stop asking for the PIN.
+Concepts to Use:
+• input() function
+• int() type conversion
+• while loop
+• Counter variables
+• Conditional statements
+• if-else statement
+• break statement
+• Comparison operators
+--------------------------------------------------------------------------------
+correct_pin = 1234
+attempts = 0
+
+while attempts < 3:
+    pin = int(input("Enter PIN: "))
+    attempts += 1
+
+    if pin == correct_pin:
+        print("Login successful")
+        break
+    else:
+        remaining = 3 - attempts
+        if remaining > 0:
+            print("Attempts remaining:", remaining)
+        else:
+            print("Account blocked")
+--------------------------------------------------------------------------------
+6. Number Searching Application Using Loop Else
+Question: Develop a number searching application.
+Create a list containing at least 15 numbers.
+Accept a number from the user and search for it in the list using a for loop.
+Apply the following conditions:
+1. If the number is found, display its position in the list.
+2. Stop searching immediately after finding the number.
+3. If the number is not found after checking the entire list, display an appropriate message using the 
+loop's else block.
+Repeat the same task using a while loop with an else block.
+Concepts to Use:
+• Lists
+• input() function
+• int() type conversion
+• for loop
+• while loop
+• else with loops
+• break statement
+• Conditional statements
+• List indexing
+
+
+--------------------------------------------------------------------------------
+
+numbers = [10,20,30,40,50,60,70,80,
+           90,100,110,120,130,140,150]
+
+search = int(input("Search number: "))
+
+# For loop
+for i in range(len(numbers)):
+    if numbers[i] == search:
+        print("Found at:", i+1)
+        break
+else:
+    print("Not found")
+
+# While loop
+i = 0
+while i < len(numbers):
+    if numbers[i] == search:
+        print("Found at:", i+1)
+        break
+    i += 1
+else:
+    print("Not found")
+--------------------------------------------------------------------------------
